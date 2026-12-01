@@ -384,7 +384,7 @@ tasks.register('curseforge', net.darkhax.curseforgegradle.TaskPublishCurseForge)
 
 tasks.register('buildAndUploadMod') {
     group = "upload"
-    dependsOn "curseforge${config.cf_project}", 'modrinth'
+    dependsOn "curseforge", 'modrinth'
 
     doLast {
         println "Upload complete."
