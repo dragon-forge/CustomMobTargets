@@ -1,5 +1,5 @@
 # Mod Info
-mod_version=21.1.1
+mod_version=21.1.2
 build_candidate=false
 
 # Mod dependencies (jei is not a requirement, but HammerLib is)
@@ -29,10 +29,10 @@ cf_project=500669
 modrinth_project=W07Wj9yV
 
 # alpha, beta, release
-release_type=alpha
+release_type=release
 
 # Keeping track of latest git commit for changelog generation!
-last_git_commit=
+last_git_commit=f28bf08c1f490fb
 
 # List of mods separated by ;
 # If a specific mod for one platform is needed, @m: or @c: prefixes are used.
