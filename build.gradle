@@ -323,8 +323,7 @@ tasks.register('curseforge', net.darkhax.curseforgegradle.TaskPublishCurseForge)
     mainFile.addGameVersion(mc_version)
     mainFile.addGameVersion('NeoForge')
     mainFile.releaseType = config.release_type
-    def changelogFile = file("CHANGELOG.md")
-    mainFile.changelog = changelogFile.exists() ? changelogFile.text : ""
+    mainFile.changelog = file("CHANGELOG.md")
     mainFile.changelogType = "markdown"
     mainFile.displayName = "[${mc_version}] ${config.mod_name} - ${config.mod_version}"
     mainFile.addEnvironment("Client", "Server")
