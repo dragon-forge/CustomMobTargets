@@ -319,7 +319,6 @@ tasks.register('curseforge', net.darkhax.curseforgegradle.TaskPublishCurseForge)
     // an UploadArtifact that can be used to configure things like versions and
     // the changelog.
     def mainFile = upload(config.cf_project, jar)
-    mainFile.changelog = 'The changelog string for this file.'
     mainFile.addGameVersion(mc_version)
     mainFile.addGameVersion('NeoForge')
     mainFile.releaseType = config.release_type
