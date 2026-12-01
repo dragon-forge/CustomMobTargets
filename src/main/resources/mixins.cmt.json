@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"minVersion": "0.8.5",
+	"package": "org.zeith.cmt.mixins",
+	"refmap": "mixins.cmt.refmap.json",
+	"target": "@env(DEFAULT)",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MobMixin"
+	],
+	"client": [
+	],
+	"server": [
+	]
+}
